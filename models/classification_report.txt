@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+    Business       0.04      0.46      0.08       142
+     Couples       0.53      0.47      0.50      4399
+      Family       0.50      0.38      0.43      2893
+     Friends       0.29      0.13      0.18      2144
+        Solo       0.13      0.28      0.18       942
+
+    accuracy                           0.36     10520
+   macro avg       0.30      0.34      0.27     10520
+weighted avg       0.43      0.36      0.38     10520
